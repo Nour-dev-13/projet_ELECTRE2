@@ -1,0 +1,16 @@
+# NetBeans & Maven build folders
+/target/
+/build/
+/dist/
+/nbproject/private/
+
+# Java compiled files
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
